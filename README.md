@@ -4,6 +4,8 @@
 
 For example, a club needs **600 × 600 px, at most 200 KB**. Instead of explaining how to resize a phone photo, send a link ending in `#w=600&h=600&kb=200`. The link preselects those rules. It doesn't contain a photo, collect submissions or send files to the club.
 
+**[Try FitLink in your browser](https://veki34715-create.github.io/FitLink/)** · [Open the 600 × 600 px club example](https://veki34715-create.github.io/FitLink/#w=600&h=600&kb=200)
+
 ## Try it locally
 
 Download and extract the repository or clone it, then open a terminal in the folder containing `package.json`. With **Node.js 22 or 24** and npm:
